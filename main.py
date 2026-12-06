@@ -2,7 +2,7 @@ from astrbot.api import logger
 from astrbot.api.event import AstrMessageEvent, filter
 from astrbot.api.star import Context, Star
 
-from .i18n import DEFAULT_LOCALE, GREETINGS
+from .i18n import t
 
 
 class MyPlugin(Star):
@@ -15,12 +15,10 @@ class MyPlugin(Star):
     @filter.command("helloworld")
     async def helloworld(self, event: AstrMessageEvent):
         """Greet the sender and echo their message."""
-        # Older AstrBot versions do not expose the session locale API.
-        get_locale = getattr(self.context, "get_locale", None)
-        locale = (
-            await get_locale(event.unified_msg_origin) if get_locale else DEFAULT_LOCALE
-        )
-        message = GREETINGS.get(locale, GREETINGS[DEFAULT_LOCALE]).format(
+        locale = await self.context.get_locale(event.unified_msg_origin)
+        message = t(
+            "greeting",
+            locale=locale,
             user_name=event.get_sender_name(),
             message=event.message_str,
         )
