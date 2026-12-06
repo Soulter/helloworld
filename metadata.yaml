@@ -1,6 +1,48 @@
-name: helloworld # 插件唯一识别名，以 astrbot_plugin_ 前缀开头
-display_name: helloworld # 用于展示的名字，可以是方便人类阅读的名字（需要版本 >= v4.5.0，低版本不会报错，请放心填写）
-desc: AstrBot 插件示例。 # 插件简短描述
-version: v1.3.0 # 插件版本号。格式：v1.1.1 或者 v1.1
-author: Soulter # 作者
-repo: https://github.com/Soulter/helloworld # 插件的仓库地址
+# Keep the name and author stable after publishing. Together they form the plugin ID.
+name: helloworld
+author: Soulter
+version: "v1.3.0"
+desc: AstrBot 插件示例。
+
+display_name: Hello World
+repo: https://github.com/Soulter/helloworld
+
+# Optional examples. Uncomment and customize the fields you need.
+# short_desc: 回复问候并复述收到的消息。
+# category: utility
+# tags:
+#   - example
+# social_link: https://github.com/Soulter
+# support_platforms:
+#   - telegram
+#   - discord
+# astrbot_version: ">=4.30.0"
+
+# contributors:
+#   - name: Soulter
+#     contact:
+#       email: plugins@example.org
+#       homepage: https://github.com/Soulter
+# links:
+#   homepage: https://github.com/Soulter/helloworld
+#   issues: https://github.com/Soulter/helloworld/issues
+#   documentation: https://example.org/docs
+#   community: https://example.org/community
+#   funding:
+#     github: https://github.com/sponsors/your-name
+#     afdian: https://afdian.com/a/your-name
+#     open_collective: https://opencollective.com/your-project
+#     buy_me_a_coffee: https://buymeacoffee.com/your-name
+#     patreon: https://www.patreon.com/your-name
+#     ko_fi: https://ko-fi.com/your-name
+#     custom:
+#       - https://example.org/support
+
+# views:
+#   - name: greeting
+#     target: chat_message
+#     title: Hello World
+#     description: Display a greeting in ChatUI.
+#     version: 1
+#     actions:
+#       - refresh
