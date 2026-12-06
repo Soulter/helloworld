@@ -1,4 +1,4 @@
-# Keep the name and author stable after publishing. Together they form the plugin ID.
+# Keep the name and author **STABLE** after publishing. Together they form the plugin ID.
 name: helloworld
 author: Soulter
 version: "v1.3.0"
@@ -7,13 +7,18 @@ desc: AstrBot 插件示例。
 display_name: Hello World
 repo: https://github.com/Soulter/helloworld
 
-# Optional examples. Uncomment and customize the fields you need.
+# Optional examples. Uncomment and customize the fields you need. See: https://docs.astrbot.app/dev/star/plugin-new.html#plugin-metadata
 # short_desc: 回复问候并复述收到的消息。
-# category: utility
+# category: utility # Recommend: utility, ai_context, entertainment, game, media, productivity, integration, platform_adapter, provider_adapter, other. See: https://docs.astrbot.app/dev/star/plugin-new.html#%E6%8E%A8%E8%8D%90%E7%9A%84%E6%8F%92%E4%BB%B6%E5%B8%82%E5%9C%BA%E5%88%86%E7%B1%BB
 # tags:
 #   - example
 # social_link: https://github.com/Soulter
 # support_platforms:
+#   - aiocqhttp
+#   - qq_official
+#   - qq_official_webhook
+#   - lark
+#   - weixin_oc
 #   - telegram
 #   - discord
 # astrbot_version: ">=4.30.0"
@@ -38,11 +43,10 @@ repo: https://github.com/Soulter/helloworld
 #     custom:
 #       - https://example.org/support
 
+# Only use this field when your plugin needs views. See: https://docs.astrbot.app/dev/star/guides/plugin-views/
 # views:
 #   - name: greeting
-#     target: chat_message
-#     title: Hello World
-#     description: Display a greeting in ChatUI.
+#     target: plugin_page
+#     title: Greeting
+#     description: Display greeting plugin webui in AstrBot WebUI
 #     version: 1
-#     actions:
-#       - refresh
